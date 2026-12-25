@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self Employed Tax Spreadsheet Canada: Free GST/HST Tracker | Maple Tax Kit</title>
+<meta name="description" content="Free Excel and Google Sheets tracker for Canadian freelancers: checks both CRA $30,000 GST/HST tests. Full kit adds bank CSV import with T2125 categories, quarterly set-aside and a year-end summary.">
+<link rel="icon" href="img/logo.png">
+<meta property="og:title" content="Maple Tax Kit: self employed tax spreadsheet for Canada">
+<meta property="og:description" content="Free GST/HST $30k threshold tracker for Canadian freelancers. Excel + Google Sheets.">
+<meta property="og:image" content="img/01-csv-import.png">
+<style>
+:root{--red:#c8102e;--ink:#1f2328;--muted:#57606a;--bg:#fbfaf8;--card:#fff;--line:#e5e1da}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:18px 0;border-bottom:1px solid var(--line);background:#fff}
+header .wrap{display:flex;align-items:center;gap:12px}
+header img{width:40px;height:40px}
+header b{font-size:18px}
+.hero{padding:48px 0 32px;text-align:center}
+.hero h1{font-size:clamp(28px,4.5vw,42px);line-height:1.2;margin:0 0 14px}
+.hero p{font-size:18px;color:var(--muted);max-width:680px;margin:0 auto 26px}
+.btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:600;text-decoration:none;margin:6px}
+.btn.primary{background:var(--red);color:#fff}
+.btn.ghost{border:2px solid var(--ink);color:var(--ink)}
+.small{font-size:14px;color:var(--muted)}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin:0 0 14px}
+.shot{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card h3{margin:0 0 8px;font-size:18px}
+ul{padding-left:20px}
+.buy{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;text-align:center}
+details{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="img/logo.png" alt="Maple Tax Kit logo"><b>Maple Tax Kit</b></div></header>
+
+<main>
+<div class="hero wrap">
+  <h1>The self employed tax spreadsheet for Canada</h1>
+  <p>Know when you must register for GST/HST, sort your expenses onto T2125 lines and hand your accountant one clean page in April. Excel and Google Sheets. No app, no sign-up: your data stays in your file.</p>
+  <a class="btn primary" href="https://payhip.com/b/E4tbi?ref=site">Get the free LITE tracker</a>
+  <a class="btn ghost" href="#full-kit">See the full kit</a>
+  <p class="small">An organizer, not tax advice.</p>
+</div>
+
+<section id="lite"><div class="wrap">
+  <h2>Free: the GST/HST $30,000 threshold tracker</h2>
+  <p>Canadian freelancers must register for GST/HST once taxable sales pass $30,000, either in one calendar quarter or over the last four quarters. The quarterly test is the one people miss. Log your invoices in Maple Tax Kit LITE and the meter checks both CRA tests for you, turning red when you cross the line.</p>
+  <img class="shot" src="img/meter-demo.gif" alt="GST/HST threshold meter filling up as income is logged" loading="lazy">
+  <p style="text-align:center"><a class="btn primary" href="https://payhip.com/b/E4tbi?ref=site">Download LITE free (Excel + Google Sheets)</a></p>
+</div></section>
+
+<section id="csv"><div class="wrap">
+  <h2>Import your bank CSV, get T2125 categories</h2>
+  <p>In the full kit, paste your bank's CSV export into Google Sheets, click <b>Toolkit &gt; Suggest categories</b>, check the suggestions and move them to Expenses. Free keyword rules work out of the box, and you can add your own free Gemini key for smarter suggestions. Works with any Canadian bank that exports CSV.</p>
+  <img class="shot" src="img/01-csv-import.png" alt="Bank CSV rows with suggested T2125 expense lines" loading="lazy">
+</div></section>
+
+<section id="features"><div class="wrap">
+  <h2>What the full kit does</h2>
+  <div class="grid">
+    <div class="card"><h3>Bank CSV import</h3><p>Expense categories suggested on the right T2125 lines.</p></div>
+    <div class="card"><h3>Expenses on T2125 lines</h3><p>Every expense tagged to the line your accountant needs.</p></div>
+    <div class="card"><h3>$30,000 threshold meter</h3><p>Both CRA small-supplier tests, every quarter.</p></div>
+    <div class="card"><h3>Quarterly set-aside</h3><p>How much to put away for tax each quarter.</p></div>
+    <div class="card"><h3>Year-end summary</h3><p>One clean T2125 page for April.</p></div>
+    <div class="card"><h3>Your province</h3><p>Pick your province once: GST 5% or HST 13 to 15%. If you're not registered, the GST/HST columns stay at zero.</p></div>
+  </div>
+  <div class="grid" style="margin-top:20px">
+    <img class="shot" src="img/02-threshold-meter.png" alt="GST/HST threshold meter" loading="lazy">
+    <img class="shot" src="img/04-year-end-summary.png" alt="Year-end T2125 summary" loading="lazy">
+  </div>
+</div></section>
+
+<section id="full-kit"><div class="wrap">
+  <h2>Get the full kit</h2>
+  <img class="shot" src="img/05-whats-included.png" alt="What's included in Maple Tax Kit" loading="lazy">
+  <div class="buy" style="margin-top:20px">
+    <div class="card"><h3>Gumroad</h3><p>Instant download, Excel + Google Sheets.</p><a class="btn primary" href="https://mhadia.gumroad.com/l/maple-tax-kit?ref=site">Buy on Gumroad</a></div>
+    <div class="card"><h3>Etsy</h3><p>Same kit, plus single-tool versions.</p><a class="btn primary" href="https://mapletaxkit.etsy.com">Shop on Etsy</a></div>
+    <div class="card"><h3>Free LITE</h3><p>Just the GST/HST meter.</p><a class="btn ghost" href="https://payhip.com/b/E4tbi?ref=site">Payhip</a> <a class="btn ghost" href="https://ko-fi.com/s/0755845de9">Ko-fi</a></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>Is this just a basic template?</summary><p>No. Besides the logs, it imports your bank's CSV and suggests a T2125 line for each expense (Google Sheets), checks both CRA $30,000 tests every quarter, works out a quarterly tax set-aside and builds a one-page T2125 summary for April. Try the free LITE meter first to see how it works.</p></details>
+  <details><summary>Will the tax math be right for my province?</summary><p>You choose your province and rate once on Start Here (GST 5% in AB, BC, SK, MB, QC and the territories; HST 13% ON, 14% NS, 15% NB/NL/PE). BC, SK and MB PST is not tracked.</p></details>
+  <details><summary>How do I get my files?</summary><p>Right after purchase: on Gumroad, the download link is on the receipt page and in your email; on Etsy, go to You &gt; Purchases &gt; Download files. For Google Sheets, open the PDF and click "Make a copy".</p></details>
+  <details><summary>Is this tax advice?</summary><p>No. Maple Tax Kit is an organizer that helps you keep records. Check your own situation with the CRA or an accountant.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">Maple Tax Kit. Spreadsheet tools for Canadian freelancers. An organizer, not tax advice.<br>Not affiliated with the Canada Revenue Agency.</div></footer>
+</body>
+</html>
